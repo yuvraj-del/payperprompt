@@ -1,4 +1,4 @@
-// ponytail: in-memory state, resets on server restart. Fine for a demo; move to a DB if it must persist.
+// In-memory state, resets on server restart. Fine for a demo; move to a DB if it must persist.
 export type Payment = { signature: string; amount: string; prompt: string; ms: number; at: number };
 
 type State = {

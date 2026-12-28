@@ -62,7 +62,7 @@ export async function POST(req: Request) {
     const conf = await retry(() => connection.confirmTransaction({ signature, ...bh }, "confirmed"));
     if (conf.value.err) throw new Error(`transaction failed: ${JSON.stringify(conf.value.err)}`);
   } catch (e) {
-    state.spent -= amount; // ponytail: refunds the reservation even if a timed-out tx actually landed; fine for devnet
+    state.spent -= amount; // Refunds the reservation even if a timed-out tx actually landed; fine for devnet
     return NextResponse.json({ error: `payment failed: ${(e as Error).message}` }, { status: 500 });
   }
   const ms = Date.now() - t0;

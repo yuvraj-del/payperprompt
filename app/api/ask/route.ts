@@ -19,7 +19,7 @@ export async function POST(req: Request) {
   if (!reference) {
     const now = Date.now();
     // Drop expired unpaid quotes, oldest first, so they can't pile up in memory.
-    // ponytail: TTL only; a flood within one TTL still grows the map, add a size cap or rate limit if exposed publicly.
+    // TTL only; a flood within one TTL still grows the map, add a size cap or rate limit if exposed publicly.
     for (const [k, q] of state.pending) {
       if (now - q.at < QUOTE_TTL_MS) break;
       state.pending.delete(k);
