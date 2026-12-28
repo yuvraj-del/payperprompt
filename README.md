@@ -1,5 +1,7 @@
 # PayPerPrompt
 
+[![Checks](https://github.com/yuvraj-del/payperprompt/actions/workflows/tests.yml/badge.svg)](https://github.com/yuvraj-del/payperprompt/actions/workflows/tests.yml)
+
 **An AI agent with its own Solana wallet that pays for each answer it gets, and stops at a spending cap.** For developers who want software to buy API calls without accounts, cards or API keys. [Try it live](https://payperprompt.onrender.com) on Solana devnet (free hosting, so the first visit can take about a minute to wake up).
 
 [![Ten paid requests on the live dashboard. Click for the video.](docs/dashboard.jpg)](https://youtu.be/_Q8L6GngaW4)
